@@ -22,7 +22,7 @@ export const PROFILE = {
     githubHandle: 'guptatejaswi651-ship-it',
     linkedin: 'https://www.linkedin.com/in/tejaswi-gupta-4396233a6/',
     linkedinHandle: 'in/tejaswi-gupta-4396233a6',
-    emailPlaceholder: 'tejaswi.gupta@example.com',
+    email: 'guptatejaswi651@gmail.com',
   },
 }
 

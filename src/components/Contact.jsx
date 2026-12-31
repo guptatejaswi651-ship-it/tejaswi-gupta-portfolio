@@ -73,22 +73,25 @@ export function Contact() {
               <ArrowUpRight className="h-4 w-4 shrink-0" />
             </a>
 
-            <div className="flex min-w-0 items-start gap-3 rounded-2xl border border-dashed border-butter/60 bg-periwinkle-dark/45 p-4 sm:col-span-2 sm:items-center">
-              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-butter/40 bg-butter/15 text-butter">
-                <Mail className="h-5 w-5" />
-              </span>
-              <div className="min-w-0">
-                <p className="text-[10px] font-bold uppercase tracking-[0.15em] text-butter">
-                  Email (Placeholder)
-                </p>
-                <p className="break-words text-sm font-medium leading-snug text-cream/90">
-                  {PROFILE.socials.emailPlaceholder}
-                </p>
-                <p className="mt-0.5 text-xs text-cream/70">
-                  Placeholder — replace with your preferred contact email
-                </p>
+            <a
+              href={`mailto:${PROFILE.socials.email}`}
+              className="group flex min-w-0 items-center justify-between gap-3 rounded-2xl border border-cream/25 bg-periwinkle-dark/75 p-4 text-cream transition-all hover:-translate-y-0.5 hover:bg-butter hover:text-navy hover:border-navy sm:col-span-2"
+            >
+              <div className="flex min-w-0 items-center gap-3">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-cream/20 bg-navy/25 group-hover:border-navy/20 group-hover:bg-cream">
+                  <Mail className="h-5 w-5" />
+                </span>
+                <div className="min-w-0">
+                  <p className="text-[10px] font-bold uppercase tracking-[0.15em] opacity-75">
+                    Email
+                  </p>
+                  <p className="break-all text-sm font-semibold leading-snug">
+                    {PROFILE.socials.email}
+                  </p>
+                </div>
               </div>
-            </div>
+              <ArrowUpRight className="h-4 w-4 shrink-0" />
+            </a>
           </div>
         </div>
 

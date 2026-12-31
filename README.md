@@ -12,7 +12,7 @@ Designed with an editorial, magazine-inspired aesthetic combining muted periwink
 - **Featured Projects** — CLARIVEX (with live screenshot & demo), VeriScope AI (solo project with live screenshot & demo), and TeachMate (documented Quick Update workflow preview & repository link)
 - **Hackathons & Experiences** — CodeStorm (Meet Utsavika), PromptWars X AgentX 2.0 (VeriScope AI), VERSEHACK 1.0 (TeachMate), CodeUnited India (CLARIVEX), and Hacktoberfest – Hack Day (Revix AI workflow)
 - **Achievements** — Top 50 (CodeUnited India), Top 13 (JioCoder Hackathon), and Special Mention for Best UI/UX (CodeStorm)
-- **Contact** — GitHub, LinkedIn, and a clearly marked email placeholder ready to update
+- **Contact** — GitHub, LinkedIn, and direct email link
 
 ## Tech Stack
 
@@ -38,7 +38,7 @@ npm run preview
 
 ## Updating Personal Details
 
-All profile copy, social URLs, project links, hackathon entries, and the email placeholder live in [`src/data/portfolio.js`](src/data/portfolio.js). Replace `emailPlaceholder` in `PROFILE.socials` with your preferred contact email before sharing publicly.
+All profile copy, social URLs, project links, hackathon entries, and contact details live in [`src/data/portfolio.js`](src/data/portfolio.js).
 
 ## Deployment
 
